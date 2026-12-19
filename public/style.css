@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e0f2fe, #7dd3fc);
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+main {
+    background-color: #ffffff;
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    
+}
+
+.search-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#city-input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+#city-input:focus {
+    outline: none;
+    border-color: #0284c7;
+    box-shadow: 0 0 3px rgba(2, 132, 199, 0.2);
+}
+
+#search-button {
+    background-color: #0284c7;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+#search-button:hover {
+    background-color: #0369a1;
+}
+
+#search-button:disabled {
+    background-color: #94a3b8;
+    cursor: not-allowed;
+}
+
+.weather-section {
+    text-align: center;
+}
+
+#weather-icon {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+#city-name {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+#temperature {
+   font-size: 60px;
+   font-weight: bold;
+   margin: 15px 0;
+
+}
+
+#weather-condition {
+    font-size: 20px;
+    color: #64748b;
+}
+
+#feels-like,
+#humidity,
+#wind-speed {
+    font-size: 16px;
+    color: #334155;
+    margin: 5px 0;
+}
+
+
+#error-message {
+    color: #dc2626;
+    font-size: 14px;
+    text-align: center;
+    font-weight: bold;
+}
+
+#loading-message {
+    color: #0284c7;
+    font-size: 14px;
+    text-align: center;
+    font-style: italic;
+}
+
+#error-message:empty, #loading-message:empty {
+    display: none;
+}
+
+.weather-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.weather-details p {
+    background-color: #f0f9ff;
+    padding: 15px 8px;
+    border-radius: 10px;
+    margin: 0;
+    font-size: 14px;
+}
+
+.weather-details p:empty {
+    display: none;
+}
